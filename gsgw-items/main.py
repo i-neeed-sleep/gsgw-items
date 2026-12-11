@@ -73,12 +73,11 @@ items = [
 
 @app.get("/")
 def read_root():
-    return {"message": "This is not an official api. This a fanmade api for all the items from the alien store in the novel 'Got Dropped into a Ghost Story, Still Gotta Work' by Baek Deok-su",
-            "endpoints": {
+    return {
                 "/items": "Get all items",
                 "/items/{item_name}": "Get a specific item",
                 "/items POST": "Add an item"
-            }}
+    }
 
 @app.get("/items")
 def get_all_items():
